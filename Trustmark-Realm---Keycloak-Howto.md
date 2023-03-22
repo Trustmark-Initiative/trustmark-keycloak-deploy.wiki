@@ -11,3 +11,5 @@ The following are the most important use cases for Trustmark Tools Admins when u
 * [[Granting roles/permissions to users to access the tools]]
 * [[Configuring clients for SSO]]
 
+> **TIP**: Whenever you are using the Keycloak administrator UI, you almost always only care about making changes to the ``Trustmark`` Realm and not the ``Master`` Realm, so always be mindful of the realm you are in when making changes.
+
