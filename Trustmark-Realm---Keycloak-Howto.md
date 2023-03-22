@@ -2,5 +2,5 @@ Keycloak is a very rich user identity management platform, and it's full capabil
 
 The current deployer automatically uses the latest version of Keycloak.  If you are doing complicated and extensive customization, you may wish to fix the version of Keycloak used by changing ``latest`` to a specific release in the ``docker-compose.yml``:
 
->>  image: "quay.io/keycloak/keycloak:latest"
+>      image: "quay.io/keycloak/keycloak:latest"
 
