@@ -2,5 +2,12 @@ Keycloak is a very rich user identity management platform, and it's full capabil
 
 The current deployer automatically uses the latest version of Keycloak.  If you are doing complicated and extensive customization, you may wish to fix the version of Keycloak used by changing ``latest`` to a specific release in the ``docker-compose.yml``:
 
->      image: "quay.io/keycloak/keycloak:latest"
+      image: "quay.io/keycloak/keycloak:latest"
+
+The following are the most important use cases for Trustmark Tools Admins when using Keycloak:
+
+* [[Enabling SSO from your enterprise]]
+* [[Adding new clients for protected APIs]]
+* [[Granting roles/permissions to users to access the tools]]
+* [[Configuring clients for SSO]]
 
