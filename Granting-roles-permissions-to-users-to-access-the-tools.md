@@ -7,8 +7,8 @@ Quick steps to assign a user to a group:
 1. Click ``Users`` on the left
 1. Find the user in the list and open their page.
 > **TIP** - You may need to use the search feature to find them, even with a small number of human users, Keycloak creates numerous service accounts associated with clients, so the list of users can get very large.
-1. Click the ``Groups`` button
-1. Click ``Join Group``, choose the group(s) to join, and click ``Join``
+4. Click the ``Groups`` button
+5. Click ``Join Group``, choose the group(s) to join, and click ``Join``
 > **TIP** - The Trustmark Realm comes with one pre-defined Super Admins group for individuals that should be admins within all tools.
 
 Quick steps to assign roles to a user:
