@@ -3,20 +3,20 @@ You can derive user permissions from incoming attributes.  This is done with Ide
 If the number of users that will be using the tools is small, it's usually easiest to just manage Trustmark Tool permissions within Keycloak by assigning roles and/or groups to users.
 
 Quick steps to assign a user to a group:
-# Make sure you are in trustmark realm
-# Click ``Users`` on the left
-# Find the user in the list and open their page.
+1. Make sure you are in trustmark realm
+1. Click ``Users`` on the left
+1. Find the user in the list and open their page.
 > **TIP** - You may need to use the search feature to find them, even with a small number of human users, Keycloak creates numerous service accounts associated with clients, so the list of users can get very large.
-# Click the ``Groups`` button
-# Click ``Join Group``, choose the group(s) to join, and click ``Join``
+1. Click the ``Groups`` button
+1. Click ``Join Group``, choose the group(s) to join, and click ``Join``
 > **TIP** - The Trustmark Realm comes with one pre-defined Super Admins group for individuals that should be admins within all tools.
 
 Quick steps to assign roles to a user:
-# Make sure you are in trustmark realm
-# Click ``Users`` on the left
-# Find the user in the list and open their page.
-# Click the ``Role mapping`` button
-# Click ``Assign role``, choose the role(s) to assign this user, and click ``Assign``
+1. Make sure you are in trustmark realm
+1. Click ``Users`` on the left
+1. Find the user in the list and open their page.
+1. Click the ``Role mapping`` button
+1. Click ``Assign role``, choose the role(s) to assign this user, and click ``Assign``
 > **TIP** - There are many roles associated with the tools, so the list of roles has multiple pages.
 
 Quick overview of the main roles (all of this information should be available within Keycloak under the ``Realm roles`` section):
